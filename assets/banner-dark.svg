@@ -1,0 +1,106 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mai Phuoc Minh Tai - AI and Computer Vision Engineer">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0F1C"/>
+      <stop offset="55%" stop-color="#0D1424"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(970 128) rotate(90) scale(165 260)">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0A0F1C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-indigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1090 74) rotate(90) scale(110 150)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#111827" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge-a" x1="760" y1="40" x2="1140" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="edge-b" x1="800" y1="220" x2="1120" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="accent-bar" x1="56" y1="48" x2="144" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="14" fill="url(#bg-dark)" stroke="#1E293B"/>
+  <rect x="1" y="1" width="1198" height="258" rx="13" fill="url(#glow-blue)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="13" fill="url(#glow-indigo)"/>
+
+  <g opacity="0.18" stroke="#475569" stroke-width="1">
+    <line x1="740" y1="0" x2="740" y2="260"/>
+    <line x1="820" y1="0" x2="820" y2="260"/>
+    <line x1="900" y1="0" x2="900" y2="260"/>
+    <line x1="980" y1="0" x2="980" y2="260"/>
+    <line x1="1060" y1="0" x2="1060" y2="260"/>
+    <line x1="1140" y1="0" x2="1140" y2="260"/>
+    <line x1="700" y1="52" x2="1200" y2="52"/>
+    <line x1="700" y1="104" x2="1200" y2="104"/>
+    <line x1="700" y1="156" x2="1200" y2="156"/>
+    <line x1="700" y1="208" x2="1200" y2="208"/>
+  </g>
+
+  <g opacity="0.88">
+    <path d="M 768 188 C 840 182, 872 86, 946 84 C 1020 82, 1054 176, 1138 158" stroke="url(#edge-a)" stroke-width="1.5" fill="none"/>
+    <path d="M 784 74 C 858 76, 892 174, 976 172 C 1050 170, 1074 88, 1144 68" stroke="url(#edge-b)" stroke-width="1.5" fill="none"/>
+    <path d="M 812 132 C 878 132, 910 124, 972 126 C 1034 128, 1070 112, 1124 114" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.2" fill="none"/>
+
+    <line x1="784" y1="74" x2="862" y2="128" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+    <line x1="768" y1="188" x2="862" y2="128" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1"/>
+    <line x1="862" y1="128" x2="946" y2="84" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="862" y1="128" x2="976" y2="172" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1"/>
+    <line x1="946" y1="84" x2="972" y2="126" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="972" y1="126" x2="976" y2="172" stroke="#818CF8" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="946" y1="84" x2="1056" y2="62" stroke="#818CF8" stroke-opacity="0.32" stroke-width="1"/>
+    <line x1="972" y1="126" x2="1058" y2="122" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1"/>
+    <line x1="976" y1="172" x2="1062" y2="192" stroke="#3B82F6" stroke-opacity="0.3" stroke-width="1"/>
+    <line x1="1056" y1="62" x2="1058" y2="122" stroke="#818CF8" stroke-opacity="0.34" stroke-width="1"/>
+    <line x1="1058" y1="122" x2="1144" y2="68" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+    <line x1="1058" y1="122" x2="1138" y2="158" stroke="#3B82F6" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="1062" y1="192" x2="1138" y2="158" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1"/>
+
+    <circle cx="972" cy="126" r="14" fill="#38BDF8" fill-opacity="0.1"/>
+    <circle cx="1058" cy="122" r="11" fill="#3B82F6" fill-opacity="0.12"/>
+    <circle cx="946" cy="84" r="9" fill="#818CF8" fill-opacity="0.12"/>
+
+    <circle cx="784" cy="74" r="3" fill="#38BDF8" fill-opacity="0.7"/>
+    <circle cx="768" cy="188" r="3" fill="#818CF8" fill-opacity="0.7"/>
+    <circle cx="862" cy="128" r="4" fill="#3B82F6"/>
+    <circle cx="946" cy="84" r="4.5" fill="#818CF8"/>
+    <circle cx="972" cy="126" r="5.5" fill="#38BDF8"/>
+    <circle cx="976" cy="172" r="4" fill="#3B82F6"/>
+    <circle cx="1056" cy="62" r="3.5" fill="#818CF8"/>
+    <circle cx="1058" cy="122" r="4.5" fill="#38BDF8"/>
+    <circle cx="1062" cy="192" r="3" fill="#3B82F6" fill-opacity="0.8"/>
+    <circle cx="1144" cy="68" r="3.5" fill="#38BDF8" fill-opacity="0.85"/>
+    <circle cx="1138" cy="158" r="3.5" fill="#818CF8" fill-opacity="0.85"/>
+
+    <text x="1152" y="238" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2">RGBT · DKD · INT8</text>
+  </g>
+
+  <line x1="56" y1="44" x2="104" y2="44" stroke="url(#accent-bar)" stroke-width="2" stroke-linecap="round"/>
+  <text x="56" y="68" fill="#38BDF8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="2">RESEARCH &amp; EDGE AI SYSTEMS · DA NANG, VIETNAM</text>
+
+  <text x="56" y="118" fill="#F8FAFC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.6">Mai Phuoc Minh Tai</text>
+  <text x="418" y="118" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="400">@zok213</text>
+
+  <text x="56" y="156" fill="#CBD5E1" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400">AI &amp; Computer Vision Engineer — Edge Inference, Multi-Modal Perception &amp; Spatial AI</text>
+
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#CBD5E1">
+    <rect x="56" y="188" width="236" height="30" rx="6" fill="#0F172A" stroke="#263248"/>
+    <text x="174" y="207" text-anchor="middle">TensorRT INT8 · Jetson Orin NX</text>
+
+    <rect x="304" y="188" width="236" height="30" rx="6" fill="#0F172A" stroke="#263248"/>
+    <text x="422" y="207" text-anchor="middle">IoTIR 2026 · ISSCEI 2025 (Top 3)</text>
+
+    <rect x="552" y="188" width="222" height="30" rx="6" fill="#0F172A" stroke="#263248"/>
+    <text x="663" y="207" text-anchor="middle">PyTorch · C++ · Python · Rust</text>
+  </g>
+</svg>

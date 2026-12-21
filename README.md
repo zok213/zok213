@@ -8,15 +8,16 @@
 
 AI & Computer Vision student in Da Nang, Vietnam — quietly building edge inference systems, clean web interfaces, and small automation tools.
 
-<a href="https://aero.pixerse.com">aero.pixerse.com</a> · <a href="https://finkrouter.io.vn">finkrouter.io.vn</a> · <a href="https://www.linkedin.com/in/t%C3%A0i-mai-ph%C6%B0%E1%BB%9Bc-minh-8a672a2a0/">LinkedIn</a> · <a href="https://leetcode.com/u/zok213/">LeetCode</a> · <a href="mailto:maiphuocminhtai21032005@gmail.com">Email</a>
+<a href="https://www.linkedin.com/in/t%C3%A0i-mai-ph%C6%B0%E1%BB%9Bc-minh-8a672a2a0/">LinkedIn</a> · <a href="https://leetcode.com/u/zok213/">LeetCode</a> · <a href="mailto:maiphuocminhtai21032005@gmail.com">Email</a>
 
 <br clear="right"/>
 
 ---
 
-### ✧ Shipped Web
-- [**aero.pixerse.com**](https://aero.pixerse.com) — Responsive dark/light, EN/VI product showcase for edge AI & autonomous drone vision.
-- [**finkrouter.io.vn**](https://finkrouter.io.vn) — Developer-focused AI API gateway landing & live route status UI.
+### ✧ Web Work (Built for Clients & Teams)
+- [**aero.pixerse.com**](https://aero.pixerse.com) — Frontend build for PiXerse's autonomous drone & edge AI product showcase (dark/light, EN/VI).
+- [**re.pixerse.com**](https://re.pixerse.com) — Frontend build for PiXerse Real Estate development management platform.
+- [**finkrouter.io.vn**](https://finkrouter.io.vn) — Frontend build for FinkRouter's AI API gateway landing & live route status UI.
 
 ### ✧ Selected Code
 | Repository | Note | Stack |

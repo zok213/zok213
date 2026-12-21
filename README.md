@@ -42,8 +42,8 @@ AI & Computer Vision student in Da Nang, Vietnam — quietly building edge infer
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,cpp,rust,react,ts,tailwind,postgres,docker,linux&theme=dark&perline=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,cpp,rust,react,ts,tailwind,postgres,docker,linux&theme=light&perline=10" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Ccpp%2Crust%2Creact%2Cts%2Ctailwind%2Cpostgres%2Cdocker%2Clinux&theme=dark&perline=10" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Ccpp%2Crust%2Creact%2Cts%2Ctailwind%2Cpostgres%2Cdocker%2Clinux&theme=light&perline=10" />
     <img alt="tech stack" src="https://skillicons.dev/icons?i=py,pytorch,cpp,rust,react,ts,tailwind,postgres,docker,linux&theme=dark&perline=10" height="36" />
   </picture>
 </p>

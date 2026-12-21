@@ -17,8 +17,4 @@ jobs:
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
           SHOW_TITLE: "false"
-          SHOW_LINES_OF_CODE: "false"
-          SHOW_PROJECTS: "false"
-          SHOW_OS: "false"
-          SHOW_EDITORS: "false"
           SECTION_NAME: "waka"

@@ -3,10 +3,10 @@
 ### こんにちは、zok213 です `(｡･ω･｡)ﾉ`
 
 <a href="https://github.com/zok213">
-  <img alt="typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1100&color=8B949E&vCenter=true&width=440&height=24&lines=computer+vision+%26+edge+ai;frontend+web+%26+media+pipelines;slowly%2C+yet+surely." />
+  <img alt="typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1100&color=8B949E&vCenter=true&width=440&height=24&lines=computer+vision+%26+edge+ai;ai+interfaces+%26+automation+workflows;slowly%2C+yet+surely." />
 </a>
 
-AI & Computer Vision student in Da Nang, Vietnam — quietly building edge inference systems, clean web interfaces, and small automation tools.
+AI & Computer Vision student in Da Nang, Vietnam — quietly building edge inference systems, AI web interfaces, and automation workflows.
 
 <a href="https://www.linkedin.com/in/t%C3%A0i-mai-ph%C6%B0%E1%BB%9Bc-minh-8a672a2a0/">LinkedIn</a> · <a href="https://leetcode.com/u/zok213/">LeetCode</a> · <a href="mailto:maiphuocminhtai21032005@gmail.com">Email</a>
 
@@ -14,7 +14,7 @@ AI & Computer Vision student in Da Nang, Vietnam — quietly building edge infer
 
 ---
 
-### ✧ Web Work (Built for Clients & Teams)
+### ✧ AI Web & Product Work (Clients & Teams)
 - [**aero.pixerse.com**](https://aero.pixerse.com) — Frontend build for PiXerse's autonomous drone & edge AI product showcase (dark/light, EN/VI).
 - [**re.pixerse.com**](https://re.pixerse.com) — Frontend build for PiXerse Real Estate development management platform.
 - [**finkrouter.io.vn**](https://finkrouter.io.vn) — Frontend build for FinkRouter's AI API gateway landing & live route status UI.
@@ -22,6 +22,7 @@ AI & Computer Vision student in Da Nang, Vietnam — quietly building edge infer
 ### ✧ Selected Code
 | Repository | Note | Stack |
 | :--- | :--- | :--- |
+| [**edge-sahi-rs**](https://github.com/zok213/edge-sahi-rs) | Zero-dependency Rust SAHI tiling, YOLO26/v8 decoding & WBF for Edge NPUs | `Rust` · `Edge NPU` |
 | [**VIbraDistill**](https://github.com/zok213/VIbraDistill) | Knowledge distillation & TensorRT INT8 for bearing fault diagnosis | `C` · `PyTorch` |
 | [**Adaptive RGBT Tracking**](https://github.com/zok213/Advanced-Multi-Modal-Target-Tracking-for-Degraded-Environments) | RGB + Thermal feature fusion for low-visibility tracking | `Python` · `PyTorch` |
 | [**StereoINR**](https://github.com/zok213/StereoINR) | Implicit neural representations for stereo depth estimation | `PyTorch` |
@@ -36,6 +37,14 @@ AI & Computer Vision student in Da Nang, Vietnam — quietly building edge infer
 - *Unified Multi-Domain Aerial Threat Detection (DEF-YOLO)* — ISSCEI 2025 (Top 3)
 - *VIbraDistill: Edge AI Predictive Maintenance* ([code](https://github.com/zok213/VIbraDistill))
 - *Vision-Based Adaptive Drop Zone Relocation for UAV Delivery*
+
+</details>
+
+<details>
+<summary><b>✧ 3D Contribution Terrain</b> <sub>(click to expand)</sub></summary>
+<br/>
+
+<img alt="3D Night View Contribution Graph" src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
 
 </details>
 

@@ -79,12 +79,6 @@ AI & Computer Vision student in Da Nang, Vietnam — quietly building edge infer
 </p>
 
 <p align="center">
-  <a href="https://open.spotify.com/track/2fuCqugHGrY5kPiILHPwwg">
-    <img alt="Radiohead - Let Down on Spotify" src="./assets/spotify-let-down.svg" width="380" />
-  </a>
-</p>
-
-<p align="center">
   <img width="440" alt="anime footer" src="https://media.giphy.com/media/1W1VHvgsydu2Yocf5b/giphy-downsized.gif" />
   <br/>
   <sub>「 コードは簡潔に、推論は速く。 」 &nbsp;|&nbsp; Da Nang, VN · late-night coffee (・ω・)ノ</sub>

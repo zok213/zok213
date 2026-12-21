@@ -24,6 +24,7 @@ AI & Computer Vision student in Da Nang, Vietnam — quietly building edge infer
 | Repository | Note | Stack |
 | :--- | :--- | :--- |
 | [**edge-sahi-rs**](https://github.com/zok213/edge-sahi-rs) | Zero-dependency Rust SAHI tiling, YOLO26/v8 decoding & WBF for Edge NPUs | `Rust` · `Edge NPU` |
+| [**clipflow-csv**](https://github.com/zok213/clipflow-csv) | Batch 9:16/4:5/16:9 video, TikTok-safe ASS subtitle & CapCut draft pipeline from CSV | `Python` · `FFmpeg` |
 | [**PokemonRL**](https://github.com/zok213/PokemonRL) | IEEE CoG 2025 RL reproduction + Rust LR35902 vectorized emulator & GRPO | `Python` · `Rust` |
 | [**VIbraDistill**](https://github.com/zok213/VIbraDistill) | Streaming DSP & edge bearing fault diagnosis (FPGA + MCU + TensorRT) | `C` · `PyTorch` |
 | [**rgbt-track**](https://github.com/zok213/rgbt-track) | Multi-modal RGB + Thermal tracking with gated spatial fusion for low-visibility scenes | `Python` · `PyTorch` |
@@ -62,9 +63,9 @@ AI & Computer Vision student in Da Nang, Vietnam — quietly building edge infer
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Ccpp%2Crust%2Creact%2Cts%2Ctailwind%2Cpostgres%2Cdocker%2Clinux&theme=dark&perline=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Ccpp%2Crust%2Creact%2Cts%2Ctailwind%2Cpostgres%2Cdocker%2Clinux&theme=light&perline=10" />
-    <img alt="tech stack" src="https://skillicons.dev/icons?i=py,pytorch,cpp,rust,react,ts,tailwind,postgres,docker,linux&theme=dark&perline=10" height="36" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Ccpp%2Crust%2Cfastapi%2Creact%2Cts%2Castro%2Ctailwind%2Cpostgres%2Cdocker%2Clinux&theme=dark&perline=12" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Ccpp%2Crust%2Cfastapi%2Creact%2Cts%2Castro%2Ctailwind%2Cpostgres%2Cdocker%2Clinux&theme=light&perline=12" />
+    <img alt="tech stack" src="https://skillicons.dev/icons?i=py,pytorch,cpp,rust,fastapi,react,ts,astro,tailwind,postgres,docker,linux&theme=dark&perline=12" height="36" />
   </picture>
 </p>
 

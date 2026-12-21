@@ -36,7 +36,7 @@ Exploring low-latency inference, model compression, multi-modal perception, and 
 ---
 
 <p align="center">
-  <img width="160" alt="anime footer gif" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaDBoeGJqbWd4a2xhb3VkNWpsOWx0M3U4ZWx2aDR4dzY3YWtjdm13NCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/1W1VHvgsydu2Yocf5b/giphy.gif" />
+  <img width="160" alt="anime footer gif" src="https://media.giphy.com/media/1W1VHvgsydu2Yocf5b/200w.gif" />
   <br/>
   <sub>PyTorch · TensorRT · OpenCV · React / TypeScript · FFmpeg · C++ · Python · Rust &nbsp;|&nbsp; late-night coffee (・ω・)ノ</sub>
 </p>

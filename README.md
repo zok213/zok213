@@ -14,24 +14,24 @@ AI & Computer Vision student in Da Nang, Vietnam — quietly building edge infer
 
 ---
 
-### ✧ Frontend Work (Clients & Teams)
-- [**aero.pixerse.com**](https://aero.pixerse.com) — Frontend build for PiXerse's autonomous drone & edge AI product showcase (dark/light, EN/VI).
-- [**re.pixerse.com**](https://re.pixerse.com) — Frontend build for PiXerse Real Estate development management platform.
-- [**finkrouter.io.vn**](https://finkrouter.io.vn) — Frontend build for FinkRouter's AI API gateway landing & live route status UI.
+### ✧ Frontend Work
+- [**EVANGELION — 超•現實**](https://zok213.github.io/EVANGELION/) ([repo](https://github.com/zok213/EVANGELION)) — Personal cinematic *Neon Genesis Evangelion* visual tribute built with Astro 5.
+- [**aero.pixerse.com**](https://aero.pixerse.com) — *(Client / Team)* Frontend build for PiXerse's autonomous drone & edge AI product showcase (dark/light, EN/VI).
+- [**re.pixerse.com**](https://re.pixerse.com) — *(Client / Team)* Frontend build for PiXerse Real Estate development management platform.
+- [**finkrouter.io.vn**](https://finkrouter.io.vn) — *(Client / Team)* Frontend build for FinkRouter's AI API gateway landing & live route status UI.
 
 ### ✧ Selected Code
 | Repository | Note | Stack |
 | :--- | :--- | :--- |
 | [**edge-sahi-rs**](https://github.com/zok213/edge-sahi-rs) | Zero-dependency Rust SAHI tiling, YOLO26/v8 decoding & WBF for Edge NPUs | `Rust` · `Edge NPU` |
 | [**PokemonRL**](https://github.com/zok213/PokemonRL) | IEEE CoG 2025 RL reproduction + Rust LR35902 vectorized emulator & GRPO | `Python` · `Rust` |
-| [**VIbraDistill**](https://github.com/zok213/VIbraDistill) | Knowledge distillation & TensorRT INT8 for bearing fault diagnosis | `C` · `PyTorch` |
-| [**Adaptive RGBT Tracking**](https://github.com/zok213/Advanced-Multi-Modal-Target-Tracking-for-Degraded-Environments) | RGB + Thermal feature fusion for low-visibility tracking | `Python` · `PyTorch` |
-| [**StereoINR**](https://github.com/zok213/StereoINR) | Implicit neural representations for stereo depth estimation | `PyTorch` |
-| [**oak_slam**](https://github.com/zok213/oak_slam) | Visual SLAM pipeline for Luxonis OAK-D | `Python` · `SLAM` |
-| [**EVANGELION**](https://github.com/zok213/EVANGELION) | Cinematic visual tribute refactored in Astro ([live](https://zok213.github.io/EVANGELION/)) | `Astro` · `CSS` |
+| [**VIbraDistill**](https://github.com/zok213/VIbraDistill) | Streaming DSP & edge bearing fault diagnosis (FPGA + MCU + TensorRT) | `C` · `PyTorch` |
+| [**rgbt-track**](https://github.com/zok213/rgbt-track) | Multi-modal RGB + Thermal tracking with gated spatial fusion for low-visibility scenes | `Python` · `PyTorch` |
+| [**StereoINR**](https://github.com/zok213/StereoINR) | Continuous stereo super-resolution optimized for Snapdragon XR2 Gen 2 / Quest 3S | `PyTorch` |
+| [**Hybrid-Emotion-Classifier**](https://github.com/zok213/Hybrid-Emotion-Classifier) | Multimodal facial + audio emotion recognition (CNN/RNN + HOG/MFCC) | `Python` · `PyTorch` |
 
-<details>
-<summary><b>✧ Papers &amp; Technical Notes</b> <sub>(click to expand)</sub></summary>
+<details open>
+<summary><b>✧ Papers &amp; Technical Notes</b></summary>
 <br/>
 
 - *Lightweight XAI for YOLO Edge Wildfire Detection* — IoTIR 2026 (Accepted)
@@ -41,20 +41,11 @@ AI & Computer Vision student in Da Nang, Vietnam — quietly building edge infer
 
 </details>
 
-<details>
-<summary><b>✧ 3D Contribution Terrain</b> <sub>(click to expand)</sub></summary>
+<details open>
+<summary><b>✧ 3D Contribution Terrain</b></summary>
 <br/>
 
 <img alt="3D Night View Contribution Graph" src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
-
-</details>
-
-<details>
-<summary><b>✧ Weekly Coding Activity</b> <sub>(WakaTime — click to expand)</sub></summary>
-<br/>
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
 
 </details>
 

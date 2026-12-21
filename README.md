@@ -49,6 +49,15 @@ AI & Computer Vision student in Da Nang, Vietnam — quietly building edge infer
 
 </details>
 
+<details open>
+<summary><b>✧ Weekly Coding Activity</b></summary>
+<br/>
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
+
+</details>
+
 <br/>
 
 <p align="center">

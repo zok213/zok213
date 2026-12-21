@@ -1,4 +1,4 @@
-<img align="right" width="210" alt="zok213 anime" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExajJqM3E3bjI3MGY3YzA4OXp5OTBodml2ZnRteTcwMmt2aXltYThuOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/onf4hjWbzn5V6/giphy.gif" />
+<img align="right" width="300" alt="zok213 anime" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExajJqM3E3bjI3MGY3YzA4OXp5OTBodml2ZnRteTcwMmt2aXltYThuOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/onf4hjWbzn5V6/giphy.gif" />
 
 ### こんにちは、zok213 です `(｡･ω･｡)ﾉ`
 
@@ -52,7 +52,15 @@ AI & Computer Vision student in Da Nang, Vietnam — quietly building edge infer
 ---
 
 <p align="center">
-  <img width="155" alt="anime footer" src="https://media.giphy.com/media/1W1VHvgsydu2Yocf5b/200w.gif" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zok213/zok213/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zok213/zok213/output/github-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/zok213/zok213/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <img width="440" alt="anime footer" src="https://media.giphy.com/media/1W1VHvgsydu2Yocf5b/giphy-downsized.gif" />
   <br/>
   <sub>「 コードは簡潔に、推論は速く。 」 &nbsp;|&nbsp; Da Nang, VN · late-night coffee (・ω・)ノ</sub>
 </p>

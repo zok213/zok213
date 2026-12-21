@@ -24,8 +24,8 @@ Computer Vision & Edge AI student in Da Nang, Vietnam. Exploring low-latency inf
 ### Papers & Notes
 - *Lightweight XAI for YOLO Edge Wildfire Detection* — IoTIR 2026 (Accepted)
 - *Unified Multi-Domain Aerial Threat Detection (DEF-YOLO)* — ISSCEI 2025 (Top 3)
-- *VIbraDistill: Edge AI Predictive Maintenance* — Under Review ([code](https://github.com/zok213/VIbraDistill))
-- *Vision-Based Adaptive Drop Zone Relocation for UAV Delivery* — Under Review
+- *VIbraDistill: Edge AI Predictive Maintenance* ([code](https://github.com/zok213/VIbraDistill))
+- *Vision-Based Adaptive Drop Zone Relocation for UAV Delivery*
 
 ### Selected Repos
 | Repository | Note | Stack |

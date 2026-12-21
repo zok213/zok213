@@ -1,0 +1,24 @@
+name: WakaTime Weekly Stats
+
+on:
+  schedule:
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    name: Update README with WakaTime stats
+    runs-on: ubuntu-latest
+    steps:
+      - uses: athul/waka-readme@master
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          SHOW_TITLE: "false"
+          SHOW_LINES_OF_CODE: "false"
+          SHOW_PROJECTS: "false"
+          SHOW_OS: "false"
+          SHOW_EDITORS: "false"
+          SECTION_NAME: "waka"

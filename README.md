@@ -1,30 +1,24 @@
-<img align="right" width="205" alt="zok213 anime gif" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExajJqM3E3bjI3MGY3YzA4OXp5OTBodml2ZnRteTcwMmt2aXltYThuOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/onf4hjWbzn5V6/giphy.gif" />
+<img align="right" width="210" alt="zok213 anime" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExajJqM3E3bjI3MGY3YzA4OXp5OTBodml2ZnRteTcwMmt2aXltYThuOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/onf4hjWbzn5V6/giphy.gif" />
 
 ### こんにちは、zok213 です `(｡･ω･｡)ﾉ`
 
-Computer Vision & Edge AI student in Da Nang, Vietnam.  
-Exploring low-latency inference, model compression, multi-modal perception, and practical web / media automation tools.
+<a href="https://github.com/zok213">
+  <img alt="typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1100&color=8B949E&vCenter=true&width=440&height=24&lines=computer+vision+%26+edge+ai;frontend+web+%26+media+pipelines;slowly%2C+yet+surely." />
+</a>
 
-> 「 コードは簡潔に、推論は速く。 」 *(keep code simple, make inference fast)*
+AI & Computer Vision student in Da Nang, Vietnam — quietly building edge inference systems, clean web interfaces, and small automation tools.
 
-<a href="https://www.linkedin.com/in/t%C3%A0i-mai-ph%C6%B0%E1%BB%9Bc-minh-8a672a2a0/">LinkedIn</a> · <a href="https://leetcode.com/u/zok213/">LeetCode</a> · <a href="mailto:maiphuocminhtai21032005@gmail.com">Email</a>
+<a href="https://aero.pixerse.com">aero.pixerse.com</a> · <a href="https://finkrouter.io.vn">finkrouter.io.vn</a> · <a href="https://www.linkedin.com/in/t%C3%A0i-mai-ph%C6%B0%E1%BB%9Bc-minh-8a672a2a0/">LinkedIn</a> · <a href="https://leetcode.com/u/zok213/">LeetCode</a> · <a href="mailto:maiphuocminhtai21032005@gmail.com">Email</a>
 
 <br clear="right"/>
 
 ---
 
-### ✧ Focus
-- **Edge inference & compression** — quantization, distillation, and TensorRT / ONNX deployment on embedded devices.
-- **Multi-modal & spatial vision** — RGB-Thermal fusion, stereo depth estimation, and visual SLAM.
-- **Frontend & media workflows** — responsive React / TypeScript UIs and Python / FFmpeg video automation pipelines.
+### ✧ Shipped Web
+- [**aero.pixerse.com**](https://aero.pixerse.com) — Responsive dark/light, EN/VI product showcase for edge AI & autonomous drone vision.
+- [**finkrouter.io.vn**](https://finkrouter.io.vn) — Developer-focused AI API gateway landing & live route status UI.
 
-### ✧ Papers & Notes
-- *Lightweight XAI for YOLO Edge Wildfire Detection* — IoTIR 2026 (Accepted)
-- *Unified Multi-Domain Aerial Threat Detection (DEF-YOLO)* — ISSCEI 2025 (Top 3)
-- *VIbraDistill: Edge AI Predictive Maintenance* ([code](https://github.com/zok213/VIbraDistill))
-- *Vision-Based Adaptive Drop Zone Relocation for UAV Delivery*
-
-### ✧ Selected Repos
+### ✧ Selected Code
 | Repository | Note | Stack |
 | :--- | :--- | :--- |
 | [**VIbraDistill**](https://github.com/zok213/VIbraDistill) | Knowledge distillation & TensorRT INT8 for bearing fault diagnosis | `C` · `PyTorch` |
@@ -33,10 +27,31 @@ Exploring low-latency inference, model compression, multi-modal perception, and 
 | [**oak_slam**](https://github.com/zok213/oak_slam) | Visual SLAM pipeline for Luxonis OAK-D | `Python` · `SLAM` |
 | [**Hybrid-Emotion-Classifier**](https://github.com/zok213/Hybrid-Emotion-Classifier) | Multimodal facial + audio emotion recognition | `Python` · `CNN/RNN` |
 
+<details>
+<summary><b>✧ Papers &amp; Technical Notes</b> <sub>(click to expand)</sub></summary>
+<br/>
+
+- *Lightweight XAI for YOLO Edge Wildfire Detection* — IoTIR 2026 (Accepted)
+- *Unified Multi-Domain Aerial Threat Detection (DEF-YOLO)* — ISSCEI 2025 (Top 3)
+- *VIbraDistill: Edge AI Predictive Maintenance* ([code](https://github.com/zok213/VIbraDistill))
+- *Vision-Based Adaptive Drop Zone Relocation for UAV Delivery*
+
+</details>
+
+<br/>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,cpp,rust,react,ts,tailwind,postgres,docker,linux&theme=dark&perline=10" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,cpp,rust,react,ts,tailwind,postgres,docker,linux&theme=light&perline=10" />
+    <img alt="tech stack" src="https://skillicons.dev/icons?i=py,pytorch,cpp,rust,react,ts,tailwind,postgres,docker,linux&theme=dark&perline=10" height="36" />
+  </picture>
+</p>
+
 ---
 
 <p align="center">
-  <img width="160" alt="anime footer gif" src="https://media.giphy.com/media/1W1VHvgsydu2Yocf5b/200w.gif" />
+  <img width="155" alt="anime footer" src="https://media.giphy.com/media/1W1VHvgsydu2Yocf5b/200w.gif" />
   <br/>
-  <sub>PyTorch · TensorRT · OpenCV · React / TypeScript · FFmpeg · C++ · Python · Rust &nbsp;|&nbsp; late-night coffee (・ω・)ノ</sub>
+  <sub>「 コードは簡潔に、推論は速く。 」 &nbsp;|&nbsp; Da Nang, VN · late-night coffee (・ω・)ノ</sub>
 </p>

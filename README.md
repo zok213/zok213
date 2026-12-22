@@ -44,6 +44,21 @@ AI & Computer Vision student in Da Nang, Vietnam — quietly building edge infer
 
 </details>
 
+<details>
+<summary><b>✧ Selected Certifications</b></summary>
+<br/>
+
+- **Industry / Proctored:** AWS Certified AI Practitioner (`AIF-C01`) · Google Cloud Associate Cloud Engineer
+- **Specializations &amp; Pro Certs (Coursera, 6 Pro Certs · 11 Specializations · 107 courses):**
+  - *Google AI Professional Certificate* — Google
+  - *Natural Language Processing Specialization* — DeepLearning.AI
+  - *Mathematics for Machine Learning Specialization* — Imperial College London
+  - *Explainable AI (XAI) Specialization* — Duke University
+  - *IBM AI Enterprise Workflow Specialization* — IBM
+- Full archive &rarr; [LinkedIn](https://www.linkedin.com/in/maiphuocminhtai/)
+
+</details>
+
 <details open>
 <summary><b>✧ 3D Contribution Terrain</b></summary>
 <br/>

@@ -1,12 +1,14 @@
-<img align="right" width="300" alt="zok213 anime" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExajJqM3E3bjI3MGY3YzA4OXp5OTBodml2ZnRteTcwMmt2aXltYThuOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/onf4hjWbzn5V6/giphy.gif" />
+<img align="right" width="275" alt="zok213 anime" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExajJqM3E3bjI3MGY3YzA4OXp5OTBodml2ZnRteTcwMmt2aXltYThuOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/onf4hjWbzn5V6/giphy.gif" />
 
 ### こんにちは、zok213 です `(｡･ω･｡)ﾉ`
 
 <a href="https://github.com/zok213">
-  <img alt="typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1100&color=8B949E&vCenter=true&width=440&height=24&lines=computer+vision+%26+edge+ai;frontend+%26+automation+workflows;slowly%2C+yet+surely." />
+  <img alt="typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1100&color=8B949E&vCenter=true&width=330&height=24&lines=computer+vision+%26+edge+ai;frontend+%26+automation+workflows;slowly%2C+yet+surely." />
 </a>
 
 AI & Computer Vision student in Da Nang, Vietnam — quietly building edge inference systems, frontend apps, and automation workflows.
+
+`focus` · edge NPU runtimes (Rust), video pipelines &amp; algorithms
 
 <a href="https://www.linkedin.com/in/maiphuocminhtai/">LinkedIn</a> · <a href="https://leetcode.com/u/zok213/">LeetCode</a> · <a href="mailto:maiphuocminhtai21032005@gmail.com">Email</a>
 

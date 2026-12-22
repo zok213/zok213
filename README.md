@@ -24,7 +24,7 @@ AI & Computer Vision student in Da Nang, Vietnam — quietly building edge infer
 | Repository | Note | Stack |
 | :--- | :--- | :--- |
 | [**edge-sahi-rs**](https://github.com/zok213/edge-sahi-rs) | Zero-dependency Rust SAHI tiling, YOLO26/v8 decoding & WBF for Edge NPUs | `Rust` · `Edge NPU` |
-| [**clipflow-csv**](https://github.com/zok213/clipflow-csv) | Batch 9:16/4:5/16:9 video, TikTok-safe ASS subtitle & CapCut draft pipeline from CSV | `Python` · `FFmpeg` |
+| [**zeroframe-rs**](https://github.com/zok213/zeroframe-rs) | Zero-Chrome pure-Rust video compositor, motion inpaint router & EBU R128 audio ducking pipe | `Rust` · `FFmpeg` |
 | [**PokemonRL**](https://github.com/zok213/PokemonRL) | IEEE CoG 2025 RL reproduction + Rust LR35902 vectorized emulator & GRPO | `Python` · `Rust` |
 | [**VIbraDistill**](https://github.com/zok213/VIbraDistill) | Streaming DSP & edge bearing fault diagnosis (FPGA + MCU + TensorRT) | `C` · `PyTorch` |
 | [**rgbt-track**](https://github.com/zok213/rgbt-track) | Multi-modal RGB + Thermal tracking with gated spatial fusion for low-visibility scenes | `Python` · `PyTorch` |

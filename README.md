@@ -50,11 +50,11 @@ AI & Computer Vision student in Da Nang, Vietnam — quietly building edge infer
 
 - **Industry / Proctored:** AWS Certified AI Practitioner (`AIF-C01`) · Google Cloud Associate Cloud Engineer
 - **Specializations &amp; Pro Certs (Coursera, 6 Pro Certs · 11 Specializations · 107 courses):**
-  - *Google AI Professional Certificate* — Google
-  - *Natural Language Processing Specialization* — DeepLearning.AI
-  - *Mathematics for Machine Learning Specialization* — Imperial College London
-  - *Explainable AI (XAI) Specialization* — Duke University
-  - *IBM AI Enterprise Workflow Specialization* — IBM
+  - [*Google AI Professional Certificate*](https://www.coursera.org/account/accomplishments/specialization/CSNSH8XKRBVB) — Google
+  - [*Natural Language Processing Specialization*](https://www.coursera.org/account/accomplishments/specialization/8P6N1QSBHDRV) — DeepLearning.AI
+  - [*Mathematics for Machine Learning Specialization*](https://www.coursera.org/account/accomplishments/specialization/BS3JL5BKJHZ1) — Imperial College London
+  - [*Explainable AI (XAI) Specialization*](https://www.coursera.org/account/accomplishments/specialization/ASJZW0XD1I8V) — Duke University
+  - [*IBM AI Enterprise Workflow Specialization*](https://www.coursera.org/account/accomplishments/specialization/RME5ZMI8YO3O) — IBM
 - Full archive &rarr; [LinkedIn](https://www.linkedin.com/in/maiphuocminhtai/)
 
 </details>
@@ -64,15 +64,6 @@ AI & Computer Vision student in Da Nang, Vietnam — quietly building edge infer
 <br/>
 
 <img alt="3D Night View Contribution Graph" src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
-
-</details>
-
-<details>
-<summary><b>✧ Weekly Coding Activity</b></summary>
-<br/>
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
 
 </details>
 

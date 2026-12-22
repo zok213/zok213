@@ -52,7 +52,7 @@ AI & Computer Vision student in Da Nang, Vietnam — quietly building edge infer
 
 </details>
 
-<details open>
+<details>
 <summary><b>✧ Weekly Coding Activity</b></summary>
 <br/>
 

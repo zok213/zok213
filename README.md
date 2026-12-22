@@ -3,12 +3,12 @@
 ### こんにちは、zok213 です `(｡･ω･｡)ﾉ`
 
 <a href="https://github.com/zok213">
-  <img alt="typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1100&color=8B949E&vCenter=true&width=330&height=24&lines=computer+vision+%26+edge+ai;frontend+%26+automation+workflows;slowly%2C+yet+surely." />
+  <img alt="typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1100&color=8B949E&vCenter=true&width=330&height=24&lines=computer+vision+%26+edge+ai;low-latency+inference+%26+perception;slowly%2C+yet+surely." />
 </a>
 
-AI & Computer Vision student in Da Nang, Vietnam — quietly building edge inference systems, frontend apps, and automation workflows.
+AI &amp; Computer Vision Engineer in Da Nang, Vietnam — building low-latency edge inference, multi-modal perception, and model compression systems.
 
-`focus` · edge NPU runtimes (Rust), video pipelines &amp; algorithms
+`focus` · Edge NPU / TensorRT runtimes, multi-modal CV &amp; embedded AI
 
 <a href="https://www.linkedin.com/in/maiphuocminhtai/">LinkedIn</a> · <a href="https://leetcode.com/u/zok213/">LeetCode</a> · <a href="mailto:maiphuocminhtai2103@gmail.com">Email</a>
 

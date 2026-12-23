@@ -39,8 +39,6 @@ AI &amp; Computer Vision Engineer in Da Nang, Vietnam — building low-latency e
 
 - *Lightweight XAI for YOLO Edge Wildfire Detection* — IoTIR 2026 (Accepted)
 - *Unified Multi-Domain Aerial Threat Detection (DEF-YOLO)* — ISSCEI 2025 (Top 3)
-- *Human-Centric AI: Shaping Twin Realities* — Research Connect 2026, FPT University Da Nang (Top 3)
-- *FPT Edu Research Festival (ResFes)* — National Finalist (Top 4)
 - *VIbraDistill: Edge AI Predictive Maintenance* ([code](https://github.com/zok213/VIbraDistill))
 - *Vision-Based Adaptive Drop Zone Relocation for UAV Delivery*
 
@@ -72,16 +70,15 @@ AI &amp; Computer Vision Engineer in Da Nang, Vietnam — building low-latency e
   <a href="https://atcoder.jp/users/zok"><img alt="AtCoder" src="https://img.shields.io/badge/AtCoder-zok%20%C2%B7%2021%20AC-38BDF8?style=flat-square&labelColor=161B22" /></a>
   &nbsp;
   <a href="https://codeforces.com/profile/maiphuocminhtai21032005"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-maiphuocminhtai21032005-1F8ACB?style=flat-square&logo=codeforces&logoColor=white&labelColor=161B22" /></a>
-  &nbsp;
-  <a href="https://github.com/zok213/CP"><img alt="CP Archive" src="https://img.shields.io/badge/Archive-zok213%2FCP-A78BFA?style=flat-square&logo=github&logoColor=white&labelColor=161B22" /></a>
 </p>
 
 </details>
 
 <details open>
-<summary><b>✧ Selected Certifications</b></summary>
+<summary><b>✧ Awards &amp; Certifications</b></summary>
 <br/>
 
+- **Awards:** Top 3, Research Connect 2026 (FPT University Da Nang) · Top 4, FPT Edu Research Festival (ResFes, National Finalist)
 - **Industry / Proctored:** AWS Certified AI Practitioner (`AIF-C01`) · Google Cloud Associate Cloud Engineer
 - **Specializations &amp; Pro Certs (Coursera, 6 Pro Certs · 11 Specializations · 107 courses):**
   - [*Google AI Professional Certificate*](https://www.coursera.org/account/accomplishments/specialization/CSNSH8XKRBVB) — Google

@@ -10,7 +10,7 @@ AI &amp; Computer Vision Engineer in Da Nang, Vietnam — building low-latency e
 
 `focus` · Edge NPU / TensorRT runtimes, multi-modal CV &amp; embedded AI
 
-<a href="https://www.linkedin.com/in/maiphuocminhtai/">LinkedIn</a> · <a href="https://leetcode.com/u/zok213/">LeetCode</a> · <a href="mailto:maiphuocminhtai2103@gmail.com">Email</a>
+<a href="https://www.linkedin.com/in/maiphuocminhtai/">LinkedIn</a> · <a href="https://leetcode.com/u/zok213/">LeetCode</a> · <a href="https://codeforces.com/profile/maiphuocminhtai21032005">Codeforces</a> · <a href="https://atcoder.jp/users/zok">AtCoder</a> · <a href="mailto:maiphuocminhtai2103@gmail.com">Email</a>
 
 <br clear="right"/>
 
@@ -26,7 +26,7 @@ AI &amp; Computer Vision Engineer in Da Nang, Vietnam — building low-latency e
 | Repository | Note | Stack |
 | :--- | :--- | :--- |
 | [**edge-sahi-rs**](https://github.com/zok213/edge-sahi-rs) | Zero-dependency Rust SAHI tiling, YOLO26/v8 decoding & WBF for Edge NPUs | `Rust` · `Edge NPU` |
-| [**vidloom**](https://github.com/zok213/vidloom) | Browser-free multi-threaded Rust video automation engine (clipper, karaoke, inpaint router, CapCut draft, FFmpeg pipe) | `Rust` · `FFmpeg` |
+| [**vidloom**](https://github.com/zok213/vidloom) | Browser-free multi-threaded Rust video automation engine (`v0.4.0`: silence jump-cut DSP, parallel FFmpeg batch clipping, karaoke, inpaint router, CapCut draft) | `Rust` · `FFmpeg` |
 | [**PokemonRL**](https://github.com/zok213/PokemonRL) | IEEE CoG 2025 RL reproduction + Rust LR35902 vectorized emulator & GRPO | `Python` · `Rust` |
 | [**VIbraDistill**](https://github.com/zok213/VIbraDistill) | Streaming DSP & edge bearing fault diagnosis (FPGA + MCU + TensorRT) | `C` · `PyTorch` |
 | [**rgbt-track**](https://github.com/zok213/rgbt-track) | Multi-modal RGB + Thermal tracking with gated spatial fusion for low-visibility scenes | `Python` · `PyTorch` |
@@ -39,8 +39,24 @@ AI &amp; Computer Vision Engineer in Da Nang, Vietnam — building low-latency e
 
 - *Lightweight XAI for YOLO Edge Wildfire Detection* — IoTIR 2026 (Accepted)
 - *Unified Multi-Domain Aerial Threat Detection (DEF-YOLO)* — ISSCEI 2025 (Top 3)
+- *Human-Centric AI: Shaping Twin Realities* — Research Connect 2026, FPT University Da Nang (Top 3)
+- *FPT Edu Research Festival (ResFes)* — National Finalist (Top 4)
 - *VIbraDistill: Edge AI Predictive Maintenance* ([code](https://github.com/zok213/VIbraDistill))
 - *Vision-Based Adaptive Drop Zone Relocation for UAV Delivery*
+
+</details>
+
+<details open>
+<summary><b>✧ Competitive Programming</b></summary>
+<br/>
+
+| Platform | Handle | Verified Solved |
+| :--- | :--- | :---: |
+| **LeetCode** | [`zok213`](https://leetcode.com/u/zok213/) | **80** (`53E · 25M · 2H`) |
+| **Codeforces** | [`maiphuocminhtai21032005`](https://codeforces.com/profile/maiphuocminhtai21032005) | **20** *(pushing to 80)* |
+| **AtCoder** | [`zok`](https://atcoder.jp/users/zok) | **21** *(pushing to 80)* |
+
+Full solution archive &rarr; [**zok213/CP**](https://github.com/zok213/CP)
 
 </details>
 

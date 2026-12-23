@@ -2,13 +2,11 @@
 
 ### こんにちは、zok213 です `(｡･ω･｡)ﾉ`
 
-**Mai Phuoc Minh Tai (Tai Mai)** — AI &amp; Computer Vision Engineer in Da Nang, Vietnam.
-
 <a href="https://github.com/zok213">
   <img alt="typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1100&color=8B949E&vCenter=true&width=330&height=24&lines=computer+vision+%26+edge+ai;low-latency+inference+%26+perception;slowly%2C+yet+surely." />
 </a>
 
-AI &amp; Computer Vision Engineer in Da Nang, Vietnam — building low-latency edge inference, multi-modal perception, and model compression systems.
+**Mai Phuoc Minh Tai (Tai Mai)** — AI &amp; Computer Vision Engineer in Da Nang, Vietnam — building low-latency edge inference, multi-modal perception, and model compression systems.
 
 `focus` · Edge NPU / TensorRT runtimes, multi-modal CV &amp; embedded AI
 
@@ -47,7 +45,7 @@ AI &amp; Computer Vision Engineer in Da Nang, Vietnam — building low-latency e
 </details>
 
 <details open>
-<summary><b>✧ Competitive Programming</b></summary>
+<summary><b>✧ Coding &amp; GitHub Stats</b></summary>
 <br/>
 
 <p align="center">
@@ -59,11 +57,11 @@ AI &amp; Computer Vision Engineer in Da Nang, Vietnam — building low-latency e
     </picture>
   </a>
   &nbsp;
-  <a href="https://codeforces.com/profile/maiphuocminhtai21032005">
+  <a href="https://github.com/zok213">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://codeforces-readme-stats.vercel.app/api/card?username=maiphuocminhtai21032005&theme=github_dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://codeforces-readme-stats.vercel.app/api/card?username=maiphuocminhtai21032005&theme=default" />
-      <img alt="Codeforces Stats" src="https://codeforces-readme-stats.vercel.app/api/card?username=maiphuocminhtai21032005&theme=github_dark" height="215" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg" />
+      <img alt="GitHub Stats" src="./assets/github-stats-dark.svg" height="215" />
     </picture>
   </a>
 </p>
@@ -72,8 +70,6 @@ AI &amp; Computer Vision Engineer in Da Nang, Vietnam — building low-latency e
   <a href="https://atcoder.jp/users/zok"><img alt="AtCoder" src="https://img.shields.io/badge/AtCoder-zok%20%C2%B7%2024%20AC-38BDF8?style=flat-square&labelColor=161B22" /></a>
   &nbsp;
   <a href="https://codeforces.com/profile/maiphuocminhtai21032005"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-maiphuocminhtai21032005-1F8ACB?style=flat-square&logo=codeforces&logoColor=white&labelColor=161B22" /></a>
-  &nbsp;
-  <a href="https://github.com/zok213/CP"><img alt="CP Archive" src="https://img.shields.io/badge/Archive-zok213%2FCP-A78BFA?style=flat-square&logo=github&logoColor=white&labelColor=161B22" /></a>
 </p>
 
 </details>
@@ -95,13 +91,8 @@ AI &amp; Computer Vision Engineer in Da Nang, Vietnam — building low-latency e
 </details>
 
 <details open>
-<summary><b>✧ GitHub Metrics &amp; 3D Contribution Terrain</b></summary>
+<summary><b>✧ 3D Contribution Terrain</b></summary>
 <br/>
-
-<!-- lowlighter/metrics — auto-regenerated daily via .github/workflows/metrics.yml -->
-<p align="center">
-  <img alt="GitHub Metrics" src="./metrics.svg" width="100%" />
-</p>
 
 <img alt="3D Night View Contribution Graph" src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
 
@@ -111,42 +102,21 @@ AI &amp; Computer Vision Engineer in Da Nang, Vietnam — building low-latency e
 
 ### ✧ Tech Stack
 
-**Languages**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,rust,go,ts,js,sql,latex&theme=dark&perline=8" height="40" />
-</p>
+| Domain | Stack &amp; Tools |
+| :--- | :--- |
+| **Languages** | `Python` · `C` · `C++` · `Rust` · `Go` · `TypeScript` · `JavaScript` · `SQL` · `LaTeX` |
+| **AI / DL / Computer Vision** | `PyTorch` · `TensorFlow` · `OpenCV` · `YOLO / SAHI` · `EigenCAM (XAI)` · `Multimodal RGB-T` · `Diffusion / Inpainting` · `Scikit-learn` · `Knowledge Distillation` |
+| **Edge AI &amp; Inference** | `TensorRT` · `ONNX Runtime` · `RKNN / RK3588` · `CUDA` · `INT8 / FP16 Quantization` · `Hailo TAPPAS` · `Qualcomm SNPE` · `GStreamer` · `vLLM / GGUF` |
+| **LLM, Speech &amp; Agents** | `LangGraph` · `MCP (Model Context Protocol)` · `RAG` · `Multi-Agent Systems` · `Whisper / Piper / Silero VAD` · `n8n` |
+| **MLOps, Data &amp; Systems** | `FastAPI` · `PostgreSQL` · `Redis` · `Qdrant` · `ChromaDB` · `Docker` · `GitHub Actions` · `Linux` · `FFmpeg` |
+| **Web &amp; Frontend** | `React` · `Astro 5` · `Tailwind CSS` · `Supabase` · `Leaflet.js` |
 
-**Deep Learning &amp; Computer Vision**
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark&perline=8" height="40" />
-</p>
-
-**Edge AI &amp; Inference Runtimes**
-<p align="center">
-  <img alt="Edge AI" src="https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
-  <img alt="ONNX" src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" />
-  <img alt="Hailo" src="https://img.shields.io/badge/Hailo_TAPPAS-FF6F00?style=for-the-badge" />
-  <img alt="Qualcomm" src="https://img.shields.io/badge/Qualcomm_SNPE-3253DC?style=for-the-badge" />
-  <img alt="vLLM" src="https://img.shields.io/badge/vLLM-000000?style=for-the-badge" />
-  <img alt="GStreamer" src="https://img.shields.io/badge/GStreamer-FF6600?style=for-the-badge" />
-</p>
-
-**MLOps &amp; Systems**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,postgres,redis,linux,githubactions&theme=dark&perline=8" height="40" />
-</p>
-
-**Web &amp; Frontend**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,fastapi,astro,tailwind,supabase&theme=dark&perline=8" height="40" />
-</p>
-
-**AI Agents &amp; Orchestration**
-<p align="center">
-  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img alt="MCP" src="https://img.shields.io/badge/Model_Context_Protocol-412991?style=for-the-badge" />
-  <img alt="RAG" src="https://img.shields.io/badge/RAG-FF4B4B?style=for-the-badge" />
-  <img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cpp,rust,go,ts,pytorch,tensorflow,opencv,fastapi,react,astro,tailwind,postgres,redis,docker,linux&theme=dark&perline=16" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,cpp,rust,go,ts,pytorch,tensorflow,opencv,fastapi,react,astro,tailwind,postgres,redis,docker,linux&theme=light&perline=16" />
+    <img alt="tech stack icons" src="https://skillicons.dev/icons?i=py,cpp,rust,go,ts,pytorch,tensorflow,opencv,fastapi,react,astro,tailwind,postgres,redis,docker,linux&theme=dark&perline=16" height="36" />
+  </picture>
 </p>
 
 ---

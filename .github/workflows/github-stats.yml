@@ -1,0 +1,31 @@
+name: Update GitHub Stats
+
+on:
+  schedule:
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch GitHub Stats SVGs (dark & light)
+        run: |
+          mkdir -p assets
+          curl -fsSL "https://github-readme-stats-fast.vercel.app/api?username=zok213&show_icons=true&include_all_commits=true&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" -o assets/github-stats-dark.svg
+          curl -fsSL "https://github-readme-stats-fast.vercel.app/api?username=zok213&show_icons=true&include_all_commits=true&theme=default&border_color=D0D7DE" -o assets/github-stats-light.svg
+          grep -q "GitHub Stats" assets/github-stats-dark.svg
+          grep -q "GitHub Stats" assets/github-stats-light.svg
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add assets/github-stats-dark.svg assets/github-stats-light.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update GitHub stats SVGs"
+            git push
+          fi

@@ -50,17 +50,35 @@ AI &amp; Computer Vision Engineer in Da Nang, Vietnam — building low-latency e
 <summary><b>✧ Competitive Programming</b></summary>
 <br/>
 
-| Platform | Handle | Verified Solved |
-| :--- | :--- | :---: |
-| **LeetCode** | [`zok213`](https://leetcode.com/u/zok213/) | **80** (`53E · 25M · 2H`) |
-| **Codeforces** | [`maiphuocminhtai21032005`](https://codeforces.com/profile/maiphuocminhtai21032005) | **20** *(pushing to 80)* |
-| **AtCoder** | [`zok`](https://atcoder.jp/users/zok) | **21** *(pushing to 80)* |
+<p align="center">
+  <a href="https://leetcode.com/u/zok213/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/zok213?theme=dark&font=JetBrains%20Mono&ext=heatmap" />
+      <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/zok213?theme=light&font=JetBrains%20Mono&ext=heatmap" />
+      <img alt="LeetCode Stats" src="https://leetcard.jacoblin.cool/zok213?theme=dark&font=JetBrains%20Mono&ext=heatmap" height="215" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://codeforces.com/profile/maiphuocminhtai21032005">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://codeforces-readme-stats.vercel.app/api/card?username=maiphuocminhtai21032005&theme=github_dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://codeforces-readme-stats.vercel.app/api/card?username=maiphuocminhtai21032005&theme=default" />
+      <img alt="Codeforces Stats" src="https://codeforces-readme-stats.vercel.app/api/card?username=maiphuocminhtai21032005&theme=github_dark" height="215" />
+    </picture>
+  </a>
+</p>
 
-Full solution archive &rarr; [**zok213/CP**](https://github.com/zok213/CP)
+<p align="center">
+  <a href="https://atcoder.jp/users/zok"><img alt="AtCoder" src="https://img.shields.io/badge/AtCoder-zok%20%C2%B7%2021%20AC-38BDF8?style=flat-square&labelColor=161B22" /></a>
+  &nbsp;
+  <a href="https://codeforces.com/profile/maiphuocminhtai21032005"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-maiphuocminhtai21032005-1F8ACB?style=flat-square&logo=codeforces&logoColor=white&labelColor=161B22" /></a>
+  &nbsp;
+  <a href="https://github.com/zok213/CP"><img alt="CP Archive" src="https://img.shields.io/badge/Archive-zok213%2FCP-A78BFA?style=flat-square&logo=github&logoColor=white&labelColor=161B22" /></a>
+</p>
 
 </details>
 
-<details>
+<details open>
 <summary><b>✧ Selected Certifications</b></summary>
 <br/>
 

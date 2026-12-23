@@ -18,6 +18,26 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Boost donut chart contrast (night-view)
+        run: |
+          python3 - <<'EOF'
+          import re
+          from pathlib import Path
+          p = Path("profile-3d-contrib/profile-night-view.svg")
+          if p.exists():
+              s = p.read_text(encoding="utf-8")
+              palette = {
+                  "#DA5B0B": "#F59E0B",
+                  "#555555": "#38BDF8",
+                  "#dea584": "#FB7185",
+                  "#ff5a03": "#A78BFA",
+                  "#3572A5": "#34D399",
+                  "#444444": "#94A3B8",
+              }
+              for old, new in palette.items():
+                  s = re.sub(re.escape(old), new, s, flags=re.IGNORECASE)
+              p.write_text(s, encoding="utf-8")
+          EOF
       - name: Commit & Push
         run: |
           git config user.name github-actions

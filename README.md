@@ -10,7 +10,7 @@
 
 `focus` · Edge NPU / TensorRT runtimes, multi-modal CV &amp; embedded AI
 
-<a href="https://www.linkedin.com/in/maiphuocminhtai/">LinkedIn</a> · <a href="https://leetcode.com/u/zok213/">LeetCode</a> · <a href="https://codeforces.com/profile/maiphuocminhtai21032005">Codeforces</a> · <a href="https://atcoder.jp/users/zok">AtCoder</a> · <a href="mailto:maiphuocminhtai2103@gmail.com">Email</a>
+<a href="https://www.linkedin.com/in/maiphuocminhtai/">LinkedIn</a> · <a href="https://leetcode.com/u/zok213/">LeetCode</a> · <a href="https://codeforces.com/profile/maiphuocminhtai21032005">Codeforces</a> · <a href="mailto:maiphuocminhtai2103@gmail.com">Email</a>
 
 <br clear="right"/>
 
@@ -45,7 +45,7 @@
 </details>
 
 <details open>
-<summary><b>✧ Coding &amp; GitHub Stats</b></summary>
+<summary><b>✧ Competitive Programming</b></summary>
 <br/>
 
 <p align="center">
@@ -53,23 +53,17 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/zok213?theme=dark&font=JetBrains%20Mono&ext=heatmap" />
       <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/zok213?theme=light&font=JetBrains%20Mono&ext=heatmap" />
-      <img alt="LeetCode Stats" src="https://leetcard.jacoblin.cool/zok213?theme=dark&font=JetBrains%20Mono&ext=heatmap" height="215" />
+      <img alt="LeetCode Stats" src="https://leetcard.jacoblin.cool/zok213?theme=dark&font=JetBrains%20Mono&ext=heatmap" height="205" />
     </picture>
   </a>
   &nbsp;
-  <a href="https://github.com/zok213">
+  <a href="https://codeforces.com/profile/maiphuocminhtai21032005">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg" />
-      <img alt="GitHub Stats" src="./assets/github-stats-dark.svg" height="215" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://codeforces-readme-stats.vercel.app/api/card?username=maiphuocminhtai21032005&theme=github_dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://codeforces-readme-stats.vercel.app/api/card?username=maiphuocminhtai21032005&theme=default" />
+      <img alt="Codeforces Stats" src="https://codeforces-readme-stats.vercel.app/api/card?username=maiphuocminhtai21032005&theme=github_dark" height="205" />
     </picture>
   </a>
-</p>
-
-<p align="center">
-  <a href="https://atcoder.jp/users/zok"><img alt="AtCoder" src="https://img.shields.io/badge/AtCoder-zok%20%C2%B7%2024%20AC-38BDF8?style=flat-square&labelColor=161B22" /></a>
-  &nbsp;
-  <a href="https://codeforces.com/profile/maiphuocminhtai21032005"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-maiphuocminhtai21032005-1F8ACB?style=flat-square&logo=codeforces&logoColor=white&labelColor=161B22" /></a>
 </p>
 
 </details>
@@ -102,21 +96,64 @@
 
 ### ✧ Tech Stack
 
-| Domain | Stack &amp; Tools |
-| :--- | :--- |
-| **Languages** | `Python` · `C` · `C++` · `Rust` · `Go` · `TypeScript` · `JavaScript` · `SQL` · `LaTeX` |
-| **AI / DL / Computer Vision** | `PyTorch` · `TensorFlow` · `OpenCV` · `YOLO / SAHI` · `EigenCAM (XAI)` · `Multimodal RGB-T` · `Diffusion / Inpainting` · `Scikit-learn` · `Knowledge Distillation` |
-| **Edge AI &amp; Inference** | `TensorRT` · `ONNX Runtime` · `RKNN / RK3588` · `CUDA` · `INT8 / FP16 Quantization` · `Hailo TAPPAS` · `Qualcomm SNPE` · `GStreamer` · `vLLM / GGUF` |
-| **LLM, Speech &amp; Agents** | `LangGraph` · `MCP (Model Context Protocol)` · `RAG` · `Multi-Agent Systems` · `Whisper / Piper / Silero VAD` · `n8n` |
-| **MLOps, Data &amp; Systems** | `FastAPI` · `PostgreSQL` · `Redis` · `Qdrant` · `ChromaDB` · `Docker` · `GitHub Actions` · `Linux` · `FFmpeg` |
-| **Web &amp; Frontend** | `React` · `Astro 5` · `Tailwind CSS` · `Supabase` · `Leaflet.js` |
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cpp,rust,go,ts,pytorch,tensorflow,opencv,fastapi,react,astro,tailwind,postgres,redis,docker,linux&theme=dark&perline=16" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,cpp,rust,go,ts,pytorch,tensorflow,opencv,fastapi,react,astro,tailwind,postgres,redis,docker,linux&theme=light&perline=16" />
-    <img alt="tech stack icons" src="https://skillicons.dev/icons?i=py,cpp,rust,go,ts,pytorch,tensorflow,opencv,fastapi,react,astro,tailwind,postgres,redis,docker,linux&theme=dark&perline=16" height="36" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cc%2Ccpp%2Crust%2Cgo%2Cts%2Cjs%2Clatex%2Cpytorch%2Ctensorflow%2Copencv%2Csklearn%2Cfastapi%2Creact%2Castro%2Ctailwind%2Cpostgres%2Credis%2Cdocker%2Clinux&theme=dark&perline=10" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cc%2Ccpp%2Crust%2Cgo%2Cts%2Cjs%2Clatex%2Cpytorch%2Ctensorflow%2Copencv%2Csklearn%2Cfastapi%2Creact%2Castro%2Ctailwind%2Cpostgres%2Credis%2Cdocker%2Clinux&theme=light&perline=10" />
+    <img alt="Core Tech Stack Icons" src="https://skillicons.dev/icons?i=py,c,cpp,rust,go,ts,js,latex,pytorch,tensorflow,opencv,sklearn,fastapi,react,astro,tailwind,postgres,redis,docker,linux&theme=dark&perline=10" />
   </picture>
+</p>
+
+<p align="center">
+  <sub><b>AI / DL &amp; Computer Vision</b></sub><br/>
+  <img alt="PyTorch" src="https://img.shields.io/badge/-PyTorch-161B22?style=flat-square&logo=pytorch&logoColor=EE4C2C" />
+  <img alt="YOLO / SAHI" src="https://img.shields.io/badge/-YOLO%20%2F%20SAHI-161B22?style=flat-square&logo=ultralytics&logoColor=00FFFF" />
+  <img alt="OpenCV" src="https://img.shields.io/badge/-OpenCV-161B22?style=flat-square&logo=opencv&logoColor=5C3EE8" />
+  <img alt="Scikit-learn" src="https://img.shields.io/badge/-Scikit--learn-161B22?style=flat-square&logo=scikitlearn&logoColor=F7931E" />
+  <img alt="EigenCAM XAI" src="https://img.shields.io/badge/-EigenCAM%20(XAI)-161B22?style=flat-square" />
+  <img alt="RGB-T Multimodal" src="https://img.shields.io/badge/-RGB--T%20Multimodal-161B22?style=flat-square" />
+  <img alt="Diffusion & Inpainting" src="https://img.shields.io/badge/-Diffusion%20%2F%20Inpainting-161B22?style=flat-square" />
+  <img alt="Knowledge Distillation" src="https://img.shields.io/badge/-Knowledge%20Distillation-161B22?style=flat-square" />
+</p>
+
+<p align="center">
+  <sub><b>Edge AI &amp; Inference Runtimes</b></sub><br/>
+  <img alt="TensorRT" src="https://img.shields.io/badge/-TensorRT-161B22?style=flat-square&logo=nvidia&logoColor=76B900" />
+  <img alt="CUDA" src="https://img.shields.io/badge/-CUDA-161B22?style=flat-square&logo=nvidia&logoColor=76B900" />
+  <img alt="ONNX Runtime" src="https://img.shields.io/badge/-ONNX%20Runtime-161B22?style=flat-square&logo=onnx&logoColor=005CED" />
+  <img alt="RKNN / RK3588" src="https://img.shields.io/badge/-RKNN%20%2F%20RK3588-161B22?style=flat-square" />
+  <img alt="Hailo TAPPAS" src="https://img.shields.io/badge/-Hailo%20TAPPAS-161B22?style=flat-square" />
+  <img alt="Qualcomm SNPE" src="https://img.shields.io/badge/-Qualcomm%20SNPE-161B22?style=flat-square&logo=qualcomm&logoColor=3253DC" />
+  <img alt="INT8 / FP16" src="https://img.shields.io/badge/-INT8%20%2F%20FP16-161B22?style=flat-square" />
+  <img alt="GStreamer" src="https://img.shields.io/badge/-GStreamer-161B22?style=flat-square" />
+  <img alt="vLLM / GGUF" src="https://img.shields.io/badge/-vLLM%20%2F%20GGUF-161B22?style=flat-square" />
+</p>
+
+<p align="center">
+  <sub><b>LLM, Speech &amp; Agentic Systems</b></sub><br/>
+  <img alt="LangGraph" src="https://img.shields.io/badge/-LangGraph-161B22?style=flat-square&logo=langchain&logoColor=1C9C7C" />
+  <img alt="MCP" src="https://img.shields.io/badge/-MCP-161B22?style=flat-square" />
+  <img alt="RAG" src="https://img.shields.io/badge/-RAG-161B22?style=flat-square" />
+  <img alt="Multi-Agent Systems" src="https://img.shields.io/badge/-Multi--Agent%20Systems-161B22?style=flat-square" />
+  <img alt="Whisper" src="https://img.shields.io/badge/-Whisper-161B22?style=flat-square&logo=openai&logoColor=white" />
+  <img alt="Piper TTS" src="https://img.shields.io/badge/-Piper%20TTS-161B22?style=flat-square" />
+  <img alt="Silero VAD" src="https://img.shields.io/badge/-Silero%20VAD-161B22?style=flat-square" />
+  <img alt="n8n" src="https://img.shields.io/badge/-n8n-161B22?style=flat-square&logo=n8n&logoColor=EA4B71" />
+</p>
+
+<p align="center">
+  <sub><b>Data, MLOps &amp; Web</b></sub><br/>
+  <img alt="FastAPI" src="https://img.shields.io/badge/-FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1" />
+  <img alt="Redis" src="https://img.shields.io/badge/-Redis-161B22?style=flat-square&logo=redis&logoColor=DC382D" />
+  <img alt="Qdrant" src="https://img.shields.io/badge/-Qdrant-161B22?style=flat-square" />
+  <img alt="ChromaDB" src="https://img.shields.io/badge/-ChromaDB-161B22?style=flat-square" />
+  <img alt="Docker" src="https://img.shields.io/badge/-Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED" />
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/-GitHub%20Actions-161B22?style=flat-square&logo=githubactions&logoColor=2088FF" />
+  <img alt="FFmpeg" src="https://img.shields.io/badge/-FFmpeg-161B22?style=flat-square&logo=ffmpeg&logoColor=007808" />
+  <img alt="Astro 5" src="https://img.shields.io/badge/-Astro%205-161B22?style=flat-square&logo=astro&logoColor=FF5D01" />
+  <img alt="Supabase" src="https://img.shields.io/badge/-Supabase-161B22?style=flat-square&logo=supabase&logoColor=3ECF8E" />
+  <img alt="Leaflet.js" src="https://img.shields.io/badge/-Leaflet.js-161B22?style=flat-square&logo=leaflet&logoColor=199900" />
 </p>
 
 ---

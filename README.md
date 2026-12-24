@@ -10,7 +10,7 @@
 
 `focus` · Edge NPU / TensorRT runtimes, multi-modal CV &amp; embedded AI
 
-<a href="https://www.linkedin.com/in/maiphuocminhtai/">LinkedIn</a> · <a href="https://leetcode.com/u/zok213/">LeetCode</a> · <a href="https://codeforces.com/profile/maiphuocminhtai21032005">Codeforces</a> · <a href="mailto:maiphuocminhtai2103@gmail.com">Email</a>
+<a href="https://www.linkedin.com/in/maiphuocminhtai/">LinkedIn</a> · <a href="https://leetcode.com/u/zok213/">LeetCode</a> · <a href="https://codeforces.com/profile/maiphuocminhtai21032005">Codeforces</a> · <a href="https://www.kaggle.com/zok213">Kaggle</a> · <a href="mailto:maiphuocminhtai2103@gmail.com">Email</a>
 
 <br clear="right"/>
 

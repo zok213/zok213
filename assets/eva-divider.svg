@@ -1,0 +1,16 @@
+<svg width="1200" height="8" viewBox="0 0 1200 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="evaLine" x1="0" y1="4" x2="1200" y2="4" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="30%" stop-color="#7F1D1D"/>
+      <stop offset="50%" stop-color="#FF2A2A"/>
+      <stop offset="70%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="3" width="1200" height="2" fill="url(#evaLine)"/>
+  <!-- Evangelion NERV-inspired center diamond -->
+  <polygon points="600,0 608,4 600,8 592,4" fill="#FF2A2A"/>
+  <polygon points="570,2 576,4 570,6 564,4" fill="#DC2626" opacity="0.85"/>
+  <polygon points="630,2 636,4 630,6 624,4" fill="#DC2626" opacity="0.85"/>
+</svg>

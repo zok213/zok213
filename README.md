@@ -1,13 +1,9 @@
-<p align="center">
-  <img width="100%" alt="zok213 Evangelion dark-red header" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7F1D1D,100:DC2626&height=135&section=header&text=Mai%20Phuoc%20Minh%20Tai%20%28Tai%20Mai%29&fontSize=32&fontColor=E5E7EB&animation=fadeIn&fontFamily=JetBrains+Mono" />
-</p>
-
-<img align="right" width="245" alt="zok213 anime" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExajJqM3E3bjI3MGY3YzA4OXp5OTBodml2ZnRteTcwMmt2aXltYThuOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/onf4hjWbzn5V6/giphy.gif" />
+<img align="right" width="275" alt="zok213 anime" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExajJqM3E3bjI3MGY3YzA4OXp5OTBodml2ZnRteTcwMmt2aXltYThuOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/onf4hjWbzn5V6/giphy.gif" />
 
 ### こんにちは、zok213 です `(｡･ω･｡)ﾉ`
 
 <a href="https://github.com/zok213">
-  <img alt="typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=3200&pause=1100&color=FF2A2A&vCenter=true&width=360&height=24&lines=computer+vision+%26+edge+ai;low-latency+inference+%26+perception;slowly%2C+yet+surely." />
+  <img alt="typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=1100&color=8B949E&vCenter=true&width=330&height=24&lines=computer+vision+%26+edge+ai;low-latency+inference+%26+perception;slowly%2C+yet+surely." />
 </a>
 
 **Mai Phuoc Minh Tai (Tai Mai)** — AI &amp; Computer Vision Engineer in Da Nang, Vietnam — building low-latency edge inference, multi-modal perception, and model compression systems.
@@ -18,16 +14,13 @@
 
 <br clear="right"/>
 
-<img src="./assets/eva-divider.svg" width="100%" alt="divider" />
+---
 
 ### ✧ Frontend Work
-
 - [**EVANGELION — 超•現實**](https://zok213.github.io/EVANGELION/) ([repo](https://github.com/zok213/EVANGELION)) — Personal cinematic *Neon Genesis Evangelion* visual tribute built with Astro 5.
 - [**aero.pixerse.com**](https://aero.pixerse.com) — *(Client / Team)* Frontend build for PiXerse's autonomous drone & edge AI product showcase (dark/light, EN/VI).
 - [**re.pixerse.com**](https://re.pixerse.com) — *(Client / Team)* Frontend build for PiXerse Real Estate development management platform.
 - [**finkrouter.io.vn**](https://finkrouter.io.vn) — *(Client / Team)* Frontend build for FinkRouter's AI API gateway landing & live route status UI.
-
-<img src="./assets/eva-divider.svg" width="100%" alt="divider" />
 
 ### ✧ Selected Code
 | Repository | Note | Stack |
@@ -40,8 +33,6 @@
 | [**StereoINR**](https://github.com/zok213/StereoINR) | Continuous stereo super-resolution optimized for Snapdragon XR2 Gen 2 / Quest 3S | `PyTorch` |
 | [**Hybrid-Emotion-Classifier**](https://github.com/zok213/Hybrid-Emotion-Classifier) | Multimodal facial + audio emotion recognition (CNN/RNN + HOG/MFCC) | `Python` · `PyTorch` |
 
-<img src="./assets/eva-divider.svg" width="100%" alt="divider" />
-
 <details open>
 <summary><b>✧ Papers &amp; Technical Notes</b></summary>
 <br/>
@@ -52,8 +43,6 @@
 - *Vision-Based Adaptive Drop Zone Relocation for UAV Delivery*
 
 </details>
-
-<img src="./assets/eva-divider.svg" width="100%" alt="divider" />
 
 <details open>
 <summary><b>✧ Competitive Programming</b></summary>
@@ -79,8 +68,6 @@
 
 </details>
 
-<img src="./assets/eva-divider.svg" width="100%" alt="divider" />
-
 <details open>
 <summary><b>✧ Awards &amp; Certifications</b></summary>
 <br/>
@@ -97,28 +84,15 @@
 
 </details>
 
-<img src="./assets/eva-divider.svg" width="100%" alt="divider" />
-
 <details open>
-<summary><b>✧ Contribution Activity &amp; 3D Terrain</b></summary>
+<summary><b>✧ 3D Contribution Terrain</b></summary>
 <br/>
 
-<div align="center">
-  <table border="0" style="background-color: #0D1117; border: 2px solid #DC2626; border-radius: 16px; border-collapse: separate; padding: 10px; width: 100%; max-width: 900px;">
-    <tr>
-      <td align="center" valign="middle" style="border: none; padding: 8px;">
-        <img src="https://streak-stats.demolab.com?user=zok213&theme=dark&background=0D1117&border=DC2626&stroke=DC2626&ring=FF2A2A&fire=FF2A2A&currStreakNum=FFFFFF&currStreakLabel=FF2A2A&sideNums=FFFFFF&sideLabels=FF6B6B&dates=9CA3AF&hide_total_contributions=false&date_format=j%20M%5B%20Y%5D" alt="GitHub Contribution Streak" width="100%" style="max-width: 720px;" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br/>
 <img alt="3D Night View Contribution Graph" src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
 
 </details>
 
-<img src="./assets/eva-divider.svg" width="100%" alt="divider" />
+<br/>
 
 ### ✧ Tech Stack
 
@@ -138,7 +112,7 @@
   <img alt="Scikit-learn" src="https://img.shields.io/badge/-Scikit--learn-161B22?style=flat-square&logo=scikitlearn&logoColor=F7931E" />
   <img alt="EigenCAM XAI" src="https://img.shields.io/badge/-EigenCAM%20(XAI)-161B22?style=flat-square" />
   <img alt="RGB-T Multimodal" src="https://img.shields.io/badge/-RGB--T%20Multimodal-161B22?style=flat-square" />
-  <img alt="Diffusion &amp; Inpainting" src="https://img.shields.io/badge/-Diffusion%20%2F%20Inpainting-161B22?style=flat-square" />
+  <img alt="Diffusion & Inpainting" src="https://img.shields.io/badge/-Diffusion%20%2F%20Inpainting-161B22?style=flat-square" />
   <img alt="Knowledge Distillation" src="https://img.shields.io/badge/-Knowledge%20Distillation-161B22?style=flat-square" />
 </p>
 
@@ -182,7 +156,7 @@
   <img alt="Leaflet.js" src="https://img.shields.io/badge/-Leaflet.js-161B22?style=flat-square&logo=leaflet&logoColor=199900" />
 </p>
 
-<img src="./assets/eva-divider.svg" width="100%" alt="divider" />
+---
 
 <p align="center">
   <picture>

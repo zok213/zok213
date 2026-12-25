@@ -10,7 +10,7 @@
 
 `focus` · Edge NPU / TensorRT runtimes, multi-modal CV &amp; embedded AI
 
-<a href="https://www.linkedin.com/in/maiphuocminhtai/">LinkedIn</a> · <a href="https://leetcode.com/u/zok213/">LeetCode</a> · <a href="https://codeforces.com/profile/maiphuocminhtai21032005">Codeforces</a> · <a href="https://www.kaggle.com/zok213">Kaggle</a> · <a href="mailto:maiphuocminhtai2103@gmail.com">Email</a>
+<a href="https://www.linkedin.com/in/maiphuocminhtai/">LinkedIn</a> · <a href="https://leetcode.com/u/zok213/">LeetCode</a> · <a href="https://www.kaggle.com/zok213">Kaggle</a> · <a href="mailto:maiphuocminhtai2103@gmail.com">Email</a>
 
 <br clear="right"/>
 
@@ -54,14 +54,6 @@
       <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/zok213?theme=dark&font=JetBrains%20Mono&ext=heatmap" />
       <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/zok213?theme=light&font=JetBrains%20Mono&ext=heatmap" />
       <img alt="LeetCode Stats" src="https://leetcard.jacoblin.cool/zok213?theme=dark&font=JetBrains%20Mono&ext=heatmap" height="205" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://codeforces.com/profile/maiphuocminhtai21032005">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://codeforces-readme-stats.vercel.app/api/card?username=maiphuocminhtai21032005&theme=github_dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://codeforces-readme-stats.vercel.app/api/card?username=maiphuocminhtai21032005&theme=default" />
-      <img alt="Codeforces Stats" src="https://codeforces-readme-stats.vercel.app/api/card?username=maiphuocminhtai21032005&theme=github_dark" height="205" />
     </picture>
   </a>
 </p>

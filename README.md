@@ -34,6 +34,8 @@
 | [**Hybrid-Emotion-Classifier**](https://github.com/zok213/Hybrid-Emotion-Classifier) | Multimodal facial + audio emotion recognition (CNN/RNN + HOG/MFCC) | `Python` · `PyTorch` |
 
 ### ✧ Open Source
+- [**sonos/tract#4136**](https://github.com/sonos/tract/pull/4136) *(Merged)* — `ResolveTo::check` soundness fix for pool/im2col ops in Sonos's pure-Rust ONNX/edge inference engine.
+- [**doobidoo/mcp-memory-service#2490**](https://github.com/doobidoo/mcp-memory-service/pull/2490) *(Merged)* — `write_origin="harvest"` attribution across hook writers and narrowed `PUT /api/memories/{hash}` provenance guard.
 - [**IkarusAILabs/SafeAI#500**](https://github.com/IkarusAILabs/SafeAI/pull/500) *(Merged)* — `smolagents` framework adapter (AST import detection, `@tool`/`Tool` extraction, and `CodeAgent` risk attribution).
 
 <details open>

@@ -34,7 +34,7 @@
 | [**Hybrid-Emotion-Classifier**](https://github.com/zok213/Hybrid-Emotion-Classifier) | Multimodal facial + audio emotion recognition (CNN/RNN + HOG/MFCC) | `Python` · `PyTorch` |
 
 ### ✧ Open Source
-- [**IkarusAILabs/SafeAI#500**](https://github.com/IkarusAILabs/SafeAI/pull/500) *(Merged)* — Added `smolagents` framework adapter with AST import detection, `@tool` / `Tool` extraction, `CodeAgent` execution-risk attribution, fixtures, docs, and claims ledger updates.
+- [**IkarusAILabs/SafeAI#500**](https://github.com/IkarusAILabs/SafeAI/pull/500) *(Merged)* — `smolagents` framework adapter (AST import detection, `@tool`/`Tool` extraction, and `CodeAgent` risk attribution).
 
 <details open>
 <summary><b>✧ Papers &amp; Technical Notes</b></summary>

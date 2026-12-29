@@ -27,11 +27,14 @@
 | :--- | :--- | :--- |
 | [**edge-sahi-rs**](https://github.com/zok213/edge-sahi-rs) | Zero-dependency Rust SAHI tiling, YOLO26/v8 decoding & WBF for Edge NPUs | `Rust` · `Edge NPU` |
 | [**vidloom**](https://github.com/zok213/vidloom) | Browser-free multi-threaded Rust video automation engine (`v0.4.0`: silence jump-cut DSP, parallel FFmpeg batch clipping, karaoke, inpaint router, CapCut draft) | `Rust` · `FFmpeg` |
-| [**PokemonRL**](https://github.com/zok213/PokemonRL) | IEEE CoG 2025 RL reproduction + Rust LR35902 vectorized emulator & GRPO | `Python` · `Rust` |
+| [**PokeRLv2**](https://github.com/zok213/PokeRLv2) | IEEE CoG 2025 RL reproduction + Rust LR35902 vectorized emulator & GRPO | `Python` · `Rust` |
 | [**VIbraDistill**](https://github.com/zok213/VIbraDistill) | Streaming DSP & edge bearing fault diagnosis (FPGA + MCU + TensorRT) | `C` · `PyTorch` |
-| [**rgbt-track**](https://github.com/zok213/rgbt-track) | Multi-modal RGB + Thermal tracking with gated spatial fusion for low-visibility scenes | `Python` · `PyTorch` |
-| [**StereoINR**](https://github.com/zok213/StereoINR) | Continuous stereo super-resolution optimized for Snapdragon XR2 Gen 2 / Quest 3S | `PyTorch` |
+| [**rgbt-reliability**](https://github.com/zok213/rgbt-reliability) | Multi-modal RGB + Thermal tracking with gated spatial fusion for low-visibility scenes | `Python` · `PyTorch` |
+| [**Scale-Liberated-StereoINR**](https://github.com/zok213/Scale-Liberated-StereoINR) | Continuous stereo super-resolution optimized for Snapdragon XR2 Gen 2 / Quest 3S | `PyTorch` |
 | [**Hybrid-Emotion-Classifier**](https://github.com/zok213/Hybrid-Emotion-Classifier) | Multimodal facial + audio emotion recognition (CNN/RNN + HOG/MFCC) | `Python` · `PyTorch` |
+
+### ✧ Open Source
+- [**IkarusAILabs/SafeAI#500**](https://github.com/IkarusAILabs/SafeAI/pull/500) *(Merged)* — Added `smolagents` framework adapter with AST import detection, `@tool` / `Tool` extraction, `CodeAgent` execution-risk attribution, fixtures, docs, and claims ledger updates.
 
 <details open>
 <summary><b>✧ Papers &amp; Technical Notes</b></summary>

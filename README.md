@@ -25,8 +25,8 @@
 ### ✧ Selected Code
 | Repository | Note | Stack |
 | :--- | :--- | :--- |
-| [**edge-sahi-rs**](https://github.com/zok213/edge-sahi-rs) | Zero-dependency Rust SAHI tiling, YOLO26/v8 decoding & WBF for Edge NPUs | `Rust` · `Edge NPU` |
-| [**vidloom**](https://github.com/zok213/vidloom) | Browser-free multi-threaded Rust video automation engine (`v0.4.0`: silence jump-cut DSP, parallel FFmpeg batch clipping, karaoke, inpaint router, CapCut draft) | `Rust` · `FFmpeg` |
+| [**edge-sahi-rs**](https://github.com/zok213/edge-sahi-rs) | Zero-dependency Rust SAHI tiling, YOLO26/v8 decoding & WBF for Edge NPUs ([crates.io](https://crates.io/crates/edge-sahi-rs)) | `Rust` · `Edge NPU` |
+| [**vidloom**](https://github.com/zok213/vidloom) | Browser-free multi-threaded Rust video automation engine (`v0.4.0`: silence jump-cut DSP, parallel FFmpeg batch clipping, karaoke, inpaint router, CapCut draft) ([crates.io](https://crates.io/crates/vidloom)) | `Rust` · `FFmpeg` |
 | [**PokeRLv2**](https://github.com/zok213/PokeRLv2) | IEEE CoG 2025 RL reproduction + Rust LR35902 vectorized emulator & GRPO | `Python` · `Rust` |
 | [**VIbraDistill**](https://github.com/zok213/VIbraDistill) | Streaming DSP & edge bearing fault diagnosis (FPGA + MCU + TensorRT) | `C` · `PyTorch` |
 | [**rgbt-reliability**](https://github.com/zok213/rgbt-reliability) | Multi-modal RGB + Thermal tracking with gated spatial fusion for low-visibility scenes | `Python` · `PyTorch` |

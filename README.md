@@ -10,7 +10,7 @@
 
 `focus` · Edge NPU / TensorRT runtimes, multi-modal CV &amp; embedded AI
 
-<a href="https://www.linkedin.com/in/maiphuocminhtai/">LinkedIn</a> · <a href="https://leetcode.com/u/zok213/">LeetCode</a> · <a href="https://www.kaggle.com/zok213">Kaggle</a> · <a href="mailto:maiphuocminhtai2103@gmail.com">Email</a>
+<a href="https://www.linkedin.com/in/maiphuocminhtai/">LinkedIn</a> · <a href="https://leetcode.com/u/zok213/">LeetCode</a> · <a href="https://www.kaggle.com/zok213">Kaggle</a> · <a href="https://crates.io/users/zok213">crates.io</a> · <a href="mailto:maiphuocminhtai2103@gmail.com">Email</a>
 
 <br clear="right"/>
 
@@ -37,6 +37,7 @@
 - [**sonos/tract#4136**](https://github.com/sonos/tract/pull/4136) *(Merged)* — `ResolveTo::check` soundness fix for pool/im2col ops in Sonos's pure-Rust ONNX/edge inference engine.
 - [**doobidoo/mcp-memory-service#2490**](https://github.com/doobidoo/mcp-memory-service/pull/2490) *(Merged)* — `write_origin="harvest"` attribution across hook writers and narrowed `PUT /api/memories/{hash}` provenance guard.
 - [**IkarusAILabs/SafeAI#500**](https://github.com/IkarusAILabs/SafeAI/pull/500) *(Merged)* — `smolagents` framework adapter (AST import detection, `@tool`/`Tool` extraction, and `CodeAgent` risk attribution).
+- [**TheVicky1/Safai_OS#191**](https://github.com/TheVicky1/Safai_OS/pull/191) *(Merged)* — `limit_detections` top-K confidence helper with unit tests for the vision inference pipeline.
 
 <details open>
 <summary><b>✧ Papers &amp; Technical Notes</b></summary>

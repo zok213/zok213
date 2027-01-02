@@ -37,6 +37,7 @@
 - [**sonos/tract#4136**](https://github.com/sonos/tract/pull/4136) *(Merged)* — `ResolveTo::check` soundness fix for pool/im2col ops in Sonos's pure-Rust ONNX/edge inference engine.
 - [**doobidoo/mcp-memory-service#2490**](https://github.com/doobidoo/mcp-memory-service/pull/2490) *(Merged)* — `write_origin="harvest"` attribution across hook writers and narrowed `PUT /api/memories/{hash}` provenance guard.
 - [**study8677/repobrain#519**](https://github.com/study8677/repobrain/pull/519) *(Merged)* — Preserve distinct pytest `FAILED` and `ERROR` incidents for the same node ID with `summary_status` persistence and backward-compatible legacy replay reconciliation.
+- [**IkarusAILabs/SafeAI#678**](https://github.com/IkarusAILabs/SafeAI/pull/678) *(Merged)* — Shared clause-level shell-access intent check across `CLAUDE.md`, `.cursorrules`, `.windsurfrules`, and Copilot instruction parsers (suppressing execution prohibitions/approval gates while preserving permission recall).
 - [**IkarusAILabs/SafeAI#500**](https://github.com/IkarusAILabs/SafeAI/pull/500) *(Merged)* — `smolagents` framework adapter (AST import detection, `@tool`/`Tool` extraction, and `CodeAgent` risk attribution).
 - [**TheVicky1/Safai_OS#191**](https://github.com/TheVicky1/Safai_OS/pull/191) *(Merged)* — `limit_detections` top-K confidence helper with unit tests for the vision inference pipeline.
 
